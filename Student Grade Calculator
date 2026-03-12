@@ -1,0 +1,56 @@
+Project Overview
+This project is a Student Grade Calculator developed using Python. It allows the user to calculate the total marks, average marks, and grade for multiple students. The program uses Python functions to organize calculations and processes student data sequentially.
+The user enters the number of students, their names, and marks for different subjects. The program then calculates and displays the result for each student.
+
+Objectives
+Build a student grade calculator using Python
+Understand the use of functions in Python
+Practice loops and conditional statements
+Process data for multiple students
+Calculate total marks, average, and grade
+
+Tools & Technologies
+Python 3
+VS Code / IDLE
+
+Project Description
+The program asks the user to enter the number of students. For each student, the user inputs the student's name and marks for three subjects.
+The program uses separate functions to:
+Calculate the total marks
+Calculate the average marks
+Determine the grade
+After performing the calculations, the program displays the results for each student including their total marks, average score, and grade.
+This project helps beginners understand how functions can be used to organize code and perform repeated tasks efficiently.
+
+Key Concepts Used
+This project demonstrates several fundamental Python programming concepts:
+Functions
+Loops (for)
+Conditional statements (if-elif-else)
+User input handling
+Basic mathematical calculations
+
+Algorithm
+Ask the user to enter the number of students
+For each student:
+Input student name
+Input marks for subjects
+Use a function to calculate total marks
+Use another function to calculate average marks
+Use a function to determine the grade
+Display the result for the student
+Repeat until all students are processed
+
+Features
+Handles multiple students
+Uses functions for structured programming
+Calculates total and average marks automatically
+Assigns grades based on average score
+Beginner-friendly and easy to understand
+
+Result
+The program successfully calculates the total marks, average marks, and grade for each student and displays the results clearly.
+
+Conclusion
+This mini project demonstrates how Python functions can be used to structure a program effectively. It also helps beginners understand how to process multiple records using loops and conditional statements.
+
